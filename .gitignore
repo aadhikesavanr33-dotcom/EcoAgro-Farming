@@ -1,0 +1,14 @@
+# Android
+.gradle/
+build/
+*.iml
+.idea/
+local.properties
+
+# Node.js
+node_modules/
+.env
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "221877131058",
+    "project_id": "smartkhet-35051",
+    "storage_bucket": "smartkhet-35051.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:221877131058:android:042db968ce96d6417e292b",
+        "android_client_info": {
+          "package_name": "com.example.smartkhet_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlryj6xdQ3c3QVYVRNtiUt7IpJE7kE0oo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
